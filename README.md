@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/wiko-logo.png" width="260" alt="WIKO">
+</p>
+
 # OrangeFox Recovery - Wiko P311
 
 Unofficial OrangeFox Recovery device tree for Wiko P311 (Wiko View 3).
